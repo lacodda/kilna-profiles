@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": {
+    "en": "Rap",
+    "ru": "Рэп"
+  },
+  "description": {
+    "en": "Sixteens, a beat by somebody, features and mixtapes.",
+    "ru": "Куплеты по шестнадцать, бит, фиты и микстейпы."
+  },
+  "author": "lacodda",
+  "kilna": "1.40",
+  "updated_at": "2026-12-26"
+}

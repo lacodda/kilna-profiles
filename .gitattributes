@@ -1,0 +1,4 @@
+# A profile is checked against the digest of its bytes, so its bytes are the
+# same on every machine.
+* text=auto eol=lf
+*.webp binary

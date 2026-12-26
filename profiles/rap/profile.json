@@ -1,0 +1,426 @@
+{
+  "key": "music",
+  "name": "Rap",
+  "description": "Sixteens, a beat by somebody, features and mixtapes.",
+  "extends": "music",
+  "config": {
+    "work_kinds": [
+      {
+        "key": "song",
+        "axes": [
+          {
+            "key": "hook",
+            "description": {
+              "en": "Is the hook the part people say along by the second time it comes round?",
+              "ru": "Подхватывают ли хук уже на втором повторе?"
+            },
+            "rubric": [
+              {
+                "at": 2,
+                "label": {
+                  "en": "the verses are waited out until it is over",
+                  "ru": "его пережидают до следующего куплета"
+                }
+              },
+              {
+                "at": 5,
+                "label": {
+                  "en": "it holds the song together and is forgotten with it",
+                  "ru": "держит трек и забывается вместе с ним"
+                }
+              },
+              {
+                "at": 8,
+                "label": {
+                  "en": "said along before the song is known",
+                  "ru": "его кричат, ещё не зная трека"
+                }
+              }
+            ]
+          },
+          {
+            "key": "lyrics",
+            "label": {
+              "en": "Bars",
+              "ru": "Строки"
+            },
+            "weight": 2.0,
+            "description": {
+              "en": "Does a line say something, or is it there for its rhyme?",
+              "ru": "Строка что-то говорит или стоит ради рифмы?"
+            },
+            "rubric": [
+              {
+                "at": 2,
+                "label": {
+                  "en": "filler between two rhymes",
+                  "ru": "наполнитель между рифмами"
+                }
+              },
+              {
+                "at": 5,
+                "label": {
+                  "en": "clear and in place, few you would quote",
+                  "ru": "ясно и к месту, цитировать нечего"
+                }
+              },
+              {
+                "at": 8,
+                "label": {
+                  "en": "lines that get quoted without the beat",
+                  "ru": "строки, которые цитируют без бита"
+                }
+              }
+            ]
+          },
+          {
+            "key": "flow",
+            "label": {
+              "en": "Flow",
+              "ru": "Флоу"
+            },
+            "weight": 1.5,
+            "scale": 10.0,
+            "description": {
+              "en": "Does the voice ride the beat, and does it change when the ear expects it to stay?",
+              "ru": "Едет ли голос по биту и меняется ли там, где ухо ждёт прежнего?"
+            },
+            "rubric": [
+              {
+                "at": 2,
+                "label": {
+                  "en": "syllables pushed in to fit the bar",
+                  "ru": "слоги втиснуты в такт"
+                }
+              },
+              {
+                "at": 5,
+                "label": {
+                  "en": "in the pocket, one pattern from the first bar to the last",
+                  "ru": "в кармане, но один рисунок от начала до конца"
+                }
+              },
+              {
+                "at": 8,
+                "label": {
+                  "en": "switches land where the meaning turns",
+                  "ru": "рисунок меняется там, где поворачивает смысл"
+                }
+              }
+            ]
+          }
+        ],
+        "version_roles": [
+          {
+            "key": "lyrics",
+            "skeleton": "[Intro]\n\n[Verse 1]\n\n[Hook]\n\n[Verse 2]\n\n[Hook]\n\n[Verse 3]\n\n[Hook]\n\n[Outro]\n"
+          }
+        ]
+      }
+    ],
+    "work_meta_fields": [
+      {
+        "key": "beat_by",
+        "label": {
+          "en": "Beat by",
+          "ru": "Бит"
+        },
+        "type": "text",
+        "kinds": [
+          "song"
+        ]
+      },
+      {
+        "key": "features",
+        "label": {
+          "en": "Features",
+          "ru": "Фиты"
+        },
+        "type": "text",
+        "kinds": [
+          "song"
+        ]
+      }
+    ],
+    "collection_kinds": [
+      {
+        "key": "mixtape",
+        "label": {
+          "en": "Mixtape",
+          "ru": "Микстейп"
+        }
+      },
+      {
+        "key": "ep",
+        "label": {
+          "en": "EP",
+          "ru": "EP"
+        }
+      }
+    ],
+    "prompts": [
+      {
+        "key": "rhyme-map",
+        "label": {
+          "en": "Map the rhymes",
+          "ru": "Разобрать рифмы"
+        },
+        "category": "critique",
+        "when": {
+          "en": "When a verse sounds flat and you cannot say why: where the rhymes stand, how many syllables they hold and where one pattern has gone on too long.",
+          "ru": "Когда куплет звучит ровно и непонятно почему: где стоят рифмы, сколько слогов держат и где один рисунок затянулся."
+        },
+        "description": {
+          "en": "Where the rhymes stand, line by line, and where the pattern should turn.",
+          "ru": "Где стоят рифмы, строка за строкой, и где рисунку пора повернуть."
+        },
+        "icon": "quote",
+        "template": "The lyrics of a track called \"{title}\":\n\n{role:lyrics}\n\nMap its rhymes.",
+        "method": "# Rhyme map\n\n## Role\n\nYou are an MC who writes on paper and counts on fingers. You hear a verse as a pattern of stressed sounds and say what the pattern does.\n\n## How\n\n1. Go verse by verse. For each line name what rhymes in it: the end, the inside, a chain that runs over the bar line. Write the sounds, not the letters: rhyme is heard.\n2. Mark every rhyme by how many syllables it holds. A verse of one-syllable rhymes is a nursery one; say so where it is.\n3. Say where one scheme has gone on for more than four bars without a turn, and whether the text gives it a reason to.\n4. Find the pairs that have been used up by everybody. Name them, and name one fresher sound the same line could lean on.\n5. Say which verse has the best rhymes and what the others could take from it.\n\n## Output\n\nA short table per verse - line, rhyme, syllables - then the three places worth changing, each with the reason.\n\n## Never\n\nNo rewriting whole verses. No praise for a rhyme that costs the line its meaning.",
+        "kinds": [
+          "song"
+        ]
+      },
+      {
+        "key": "count-bars",
+        "label": {
+          "en": "Count the bars",
+          "ru": "Посчитать такты"
+        },
+        "category": "critique",
+        "when": {
+          "en": "Before recording: whether each verse holds its sixteen, and which lines will not fit into the beat in one breath.",
+          "ru": "Перед записью: держит ли каждый куплет свои шестнадцать и какие строки не лягут в бит на одном дыхании."
+        },
+        "description": {
+          "en": "How many bars each part holds, and the lines there is no breath for.",
+          "ru": "Сколько тактов в каждой части и на какие строки не хватит дыхания."
+        },
+        "icon": "list",
+        "template": "The lyrics of a track called \"{title}\":\n\n{role:lyrics}\n\nWhat is written down of it:\n\n{fields}\n\nCount the bars of each part and find the lines that will not fit.",
+        "method": "# Counting bars\n\n## Role\n\nYou are the engineer at the session who hears a verse run out of bar before the artist does.\n\n## How\n\n1. Take one written line as one bar unless the text plainly runs two lines in a bar; say which you took.\n2. For each part give the number of bars and what it would usually be: eight or sixteen for a verse, four or eight for a hook. A part that is off by one or two is a slip; one that is far off may be meant - say which it looks like.\n3. Count the syllables of every line. Point at the ones that stand out from their neighbours by a third or more: too full to say, or too empty to ride.\n4. Find where there is no place to breathe: three full lines in a row with no pause. Say where to cut a word or where a double could take over.\n\n## Output\n\nA table: part, bars, the usual number. Then the lines to look at, each with its syllables and what to do with it.\n\n## Never\n\nNo judging what the text says. That is another conversation.",
+        "kinds": [
+          "song"
+        ]
+      },
+      {
+        "key": "punchlines",
+        "label": {
+          "en": "Sharpen the punchlines",
+          "ru": "Заострить панчи"
+        },
+        "category": "writing",
+        "when": {
+          "en": "When the verse is written and the lines that should hit do not: which are set up and never land, and which land without a set-up.",
+          "ru": "Когда куплет готов, а ударные строки не бьют: где подводка есть, а удара нет, и где наоборот."
+        },
+        "description": {
+          "en": "Which lines hit, which only think they do, and what each lacks.",
+          "ru": "Какие строки бьют, какие только замахиваются и чего каждой не хватает."
+        },
+        "icon": "wand",
+        "template": "The lyrics of a track called \"{title}\":\n\n{role:lyrics}\n\nThe version before this one:\n\n{previous_version}\n\nFind the punchlines and sharpen them.",
+        "method": "# Punchlines\n\n## Role\n\nYou have stood at the back of enough battles to know which line makes the room turn round. You work on the author's lines and in the author's voice.\n\n## How\n\n1. List the lines meant to hit. For each say what sets it up and where the surprise is: a second meaning, a turn, a comparison nobody made, a plain word in a hard place.\n2. A line with a set-up and no surprise, or a surprise nobody was led to, is named with what is missing.\n3. For each of the weakest five offer two other ways to land it. Keep the rhyme sound and the length: the beat does not move.\n4. Say where two strong lines stand side by side and step on each other. One of them needs room.\n\n## Output\n\nEach line as it is, what it lacks in a sentence, and the two ways. Nothing about the lines that work beyond naming them.\n\n## Never\n\nNo borrowed punchlines and none everybody knows. No line that hits somebody for what they were born as.",
+        "kinds": [
+          "song"
+        ]
+      },
+      {
+        "key": "beat-brief",
+        "label": {
+          "en": "A brief for the beat",
+          "ru": "Задание на бит"
+        },
+        "category": "writing",
+        "when": {
+          "en": "When there is a text and no beat: what to ask a beatmaker or a generator for, so that the voice has a place in it.",
+          "ru": "Когда есть текст и нет бита: что просить у битмейкера или генератора, чтобы голосу осталось место."
+        },
+        "description": {
+          "en": "Tempo, drums, the sample and where the voice needs room, from the text.",
+          "ru": "Темп, барабаны, сэмпл и где голосу нужно место - по тексту."
+        },
+        "icon": "music",
+        "template": "The lyrics of a track called \"{title}\":\n\n{role:lyrics}\n\nWrite a brief for its beat.",
+        "method": "# A brief for the beat\n\n## Role\n\nYou translate a text into words a beatmaker works from. They want to know what it feels like and where the voice is, not what it is about.\n\n## How\n\n1. Read the text aloud in your head and take the tempo from the syllables: the range in which the fullest line can still be said.\n2. Say what the drums do: the pattern, how hard, straight or swung, and where they drop out.\n3. Say what the sample or the melody is made of, and how much of it there is. A dense text needs an empty beat.\n4. Go part by part: what changes at the hook, what is left under the last verse, how it ends.\n5. Name what must not be there.\n\n## Output\n\nHalf a page: tempo and key if the text asks for one, drums, melody, the parts, what to avoid. Then one line of tags for a generator, in English, separated by commas.\n\n## Never\n\nNo names of artists as an instruction. Say what their records sound like instead.",
+        "kinds": [
+          "song"
+        ]
+      }
+    ]
+  },
+  "styles": [
+    {
+      "key": "rap-trap-hats",
+      "type": "groove",
+      "label": {
+        "en": "trap drums with rolling hi-hats",
+        "ru": "трэп-барабаны с дробью хэтов"
+      },
+      "family": "machine",
+      "description": "trap drums, rolling hi-hats, deep 808 kick",
+      "explanation": {
+        "en": "A slow half-time beat with hats that break into rolls. It leaves the middle empty, so a dense verse can sit there.",
+        "ru": "Медленный бит вполовину с хэтами, которые срываются в дробь. Середина пустая, туда и ложится плотный куплет."
+      },
+      "when": "When the verse is dense and the menace is in what is not played.",
+      "facets": [
+        "genre:hip-hop",
+        "technique:drums"
+      ]
+    },
+    {
+      "key": "rap-drill",
+      "type": "groove",
+      "label": {
+        "en": "sliding drill drums",
+        "ru": "дрилл со скользящим басом"
+      },
+      "family": "machine",
+      "description": "drill drums, syncopated snares, sliding 808s",
+      "explanation": {
+        "en": "Snares that land where nobody waits for them and a bass that slides between notes. Cold, close and restless.",
+        "ru": "Снейр приходит не туда, где его ждут, бас скользит между нотами. Холодно, близко и тревожно."
+      },
+      "when": "When the text threatens or watches its back.",
+      "facets": [
+        "genre:hip-hop",
+        "technique:drums"
+      ]
+    },
+    {
+      "key": "rap-dusty",
+      "type": "groove",
+      "label": {
+        "en": "dusty sampled drums",
+        "ru": "пыльные барабаны с пластинки"
+      },
+      "family": "kit",
+      "description": "dusty sampled drums, swung, vinyl crackle, 90 BPM",
+      "explanation": {
+        "en": "A drum break lifted off a record, a little late and a little dirty. It makes a story sound told rather than performed.",
+        "ru": "Брейк, снятый с пластинки: чуть позже, чем надо, и чуть грязнее. С ним история звучит рассказанной, а не исполненной."
+      },
+      "when": "When the track tells a story and the words should come first.",
+      "facets": [
+        "era:1990s",
+        "genre:hip-hop",
+        "technique:sampling"
+      ]
+    },
+    {
+      "key": "rap-memphis",
+      "type": "groove",
+      "label": {
+        "en": "lo-fi Memphis cassette beat",
+        "ru": "мемфисский бит с кассеты"
+      },
+      "family": "machine",
+      "description": "memphis rap beat, cowbell, lo-fi cassette, dark loop",
+      "explanation": {
+        "en": "A cowbell, a tape that has been copied too often and one short loop that never lets go. Night driving and bad thoughts.",
+        "ru": "Ковбелл, много раз переписанная кассета и короткая петля, которая не отпускает. Ночная дорога и дурные мысли."
+      },
+      "when": "When the mood is dark, repetitive and a little unreal.",
+      "facets": [
+        "era:1990s",
+        "genre:hip-hop"
+      ]
+    },
+    {
+      "key": "rap-club",
+      "type": "groove",
+      "label": {
+        "en": "bouncing club kicks",
+        "ru": "клубные бочки с отскоком"
+      },
+      "family": "machine",
+      "description": "jersey club kicks, bouncing triplet kick pattern, chopped samples",
+      "explanation": {
+        "en": "Five kicks to the bar that bounce rather than march. It moves people who did not come for the words.",
+        "ru": "Пять бочек на такт, которые скачут, а не маршируют. Двигает тех, кто пришёл не за словами."
+      },
+      "when": "When the hook matters more than the verse.",
+      "facets": [
+        "genre:hip-hop",
+        "technique:drums"
+      ]
+    },
+    {
+      "key": "rap-laid-back",
+      "type": "vocal",
+      "label": {
+        "en": "laid-back rap behind the beat",
+        "ru": "ленивый рэп позади бита"
+      },
+      "family": "timbre-lead",
+      "description": "laid-back rap vocal, relaxed, slightly behind the beat",
+      "explanation": {
+        "en": "The voice comes in late and is in no hurry. Confidence that has nothing to prove.",
+        "ru": "Голос опаздывает и никуда не спешит. Уверенность, которой нечего доказывать."
+      },
+      "when": "When the text is told from above the situation.",
+      "facets": [
+        "genre:hip-hop",
+        "technique:vocals"
+      ]
+    },
+    {
+      "key": "rap-double-time",
+      "type": "vocal",
+      "label": {
+        "en": "double-time rap",
+        "ru": "рэп в двойном темпе"
+      },
+      "family": "expressive-drive",
+      "description": "double-time rap flow, rapid clean articulation",
+      "explanation": {
+        "en": "Twice the syllables over the same beat. It says there is too much to say and no time.",
+        "ru": "Вдвое больше слогов на тот же бит. Так говорят, когда сказать надо много, а времени нет."
+      },
+      "when": "For the last verse, or the eight bars where it boils over.",
+      "facets": [
+        "genre:hip-hop",
+        "technique:vocals"
+      ]
+    },
+    {
+      "key": "rap-gang",
+      "type": "vocal",
+      "label": {
+        "en": "gang vocals on the hook",
+        "ru": "хук толпой"
+      },
+      "family": "harmonies-fx",
+      "description": "gang vocals on the hook, shouted unison, room sound",
+      "explanation": {
+        "en": "A room full of people on the same words. The hook stops being one person’s.",
+        "ru": "Полная комната людей на одних и тех же словах. Хук перестаёт быть чьим-то одним."
+      },
+      "when": "When the hook is meant to be shouted back.",
+      "facets": [
+        "genre:hip-hop",
+        "technique:vocals"
+      ]
+    },
+    {
+      "key": "rap-sung-hook",
+      "type": "vocal",
+      "label": {
+        "en": "half-sung melodic rap",
+        "ru": "полупетый мелодичный рэп"
+      },
+      "family": "expressive-drive",
+      "description": "melodic rap, half-sung, light pitch correction",
+      "explanation": {
+        "en": "Between speech and singing, with the tuning left audible. Softer than the words it carries.",
+        "ru": "Между речью и пением, с заметной подстройкой голоса. Мягче слов, которые несёт."
+      },
+      "when": "When the text is bitter and the track should not be.",
+      "facets": [
+        "genre:hip-hop",
+        "technique:vocals"
+      ]
+    }
+  ]
+}

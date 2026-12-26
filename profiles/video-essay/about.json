@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": {
+    "en": "Video essays",
+    "ru": "Видеоэссе"
+  },
+  "description": {
+    "en": "Long videos made of a script, a shot list and archive footage, with a list of what every claim rests on.",
+    "ru": "Длинные ролики из сценария, списка кадров и архива, со списком, на чём держится каждое утверждение."
+  },
+  "author": "lacodda",
+  "kilna": "1.40",
+  "updated_at": "2026-12-26"
+}

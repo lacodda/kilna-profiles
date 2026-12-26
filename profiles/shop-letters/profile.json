@@ -1,0 +1,288 @@
+{
+  "key": "newsletter",
+  "name": "Letters of a shop",
+  "description": "New things, stories behind them, and letters that go out by themselves after an order.",
+  "extends": "newsletter",
+  "config": {
+    "work_kinds": [
+      {
+        "key": "issue",
+        "label": {
+          "en": "Letter",
+          "ru": "Письмо"
+        },
+        "axes": [
+          {
+            "key": "value",
+            "description": {
+              "en": "Is there something in it for a person who will buy nothing today?",
+              "ru": "Есть ли в нём что-то для того, кто сегодня ничего не купит?"
+            }
+          },
+          {
+            "key": "ask",
+            "label": {
+              "en": "Ask",
+              "ru": "Призыв"
+            },
+            "weight": 1.0,
+            "scale": 10.0,
+            "description": {
+              "en": "Is it clear what to press, and is there one thing to press?",
+              "ru": "Понятно ли, что нажать, и одна ли это вещь?"
+            },
+            "rubric": [
+              {
+                "at": 2,
+                "label": {
+                  "en": "five buttons, all of them loud",
+                  "ru": "пять кнопок, и все кричат"
+                }
+              },
+              {
+                "at": 5,
+                "label": {
+                  "en": "one button that says \"buy\"",
+                  "ru": "одна кнопка «купить»"
+                }
+              },
+              {
+                "at": 8,
+                "label": {
+                  "en": "the button finishes the sentence before it",
+                  "ru": "кнопка договаривает фразу перед ней"
+                }
+              }
+            ]
+          }
+        ],
+        "version_roles": [
+          {
+            "key": "draft",
+            "skeleton": {
+              "en": "Subject: \nPreview: \n\n## Opening\n\n\n## The thing\n\n\n## What to press\n\n",
+              "ru": "Тема: \nПревью: \n\n## Начало\n\n\n## Вещь\n\n\n## Что нажать\n\n"
+            }
+          }
+        ]
+      },
+      {
+        "key": "special",
+        "label": {
+          "en": "New collection",
+          "ru": "Новая коллекция"
+        },
+        "axes": [
+          {
+            "key": "value",
+            "description": {
+              "en": "Is there something in it for a person who will buy nothing today?",
+              "ru": "Есть ли в нём что-то для того, кто сегодня ничего не купит?"
+            }
+          },
+          {
+            "key": "ask",
+            "label": {
+              "en": "Ask",
+              "ru": "Призыв"
+            },
+            "weight": 1.0,
+            "scale": 10.0,
+            "description": {
+              "en": "Is it clear what to press, and is there one thing to press?",
+              "ru": "Понятно ли, что нажать, и одна ли это вещь?"
+            },
+            "rubric": [
+              {
+                "at": 2,
+                "label": {
+                  "en": "five buttons, all of them loud",
+                  "ru": "пять кнопок, и все кричат"
+                }
+              },
+              {
+                "at": 5,
+                "label": {
+                  "en": "one button that says \"buy\"",
+                  "ru": "одна кнопка «купить»"
+                }
+              },
+              {
+                "at": 8,
+                "label": {
+                  "en": "the button finishes the sentence before it",
+                  "ru": "кнопка договаривает фразу перед ней"
+                }
+              }
+            ]
+          }
+        ],
+        "version_roles": [
+          {
+            "key": "draft",
+            "skeleton": {
+              "en": "Subject: \nPreview: \n\n## Opening\n\n\n## The thing\n\n\n## What to press\n\n",
+              "ru": "Тема: \nПревью: \n\n## Начало\n\n\n## Вещь\n\n\n## Что нажать\n\n"
+            }
+          }
+        ]
+      },
+      {
+        "key": "sequence",
+        "label": {
+          "en": "Automatic letter",
+          "ru": "Автописьмо"
+        },
+        "axes": [
+          {
+            "key": "value",
+            "description": {
+              "en": "Is there something in it for a person who will buy nothing today?",
+              "ru": "Есть ли в нём что-то для того, кто сегодня ничего не купит?"
+            }
+          },
+          {
+            "key": "ask",
+            "label": {
+              "en": "Ask",
+              "ru": "Призыв"
+            },
+            "weight": 1.0,
+            "scale": 10.0,
+            "description": {
+              "en": "Is it clear what to press, and is there one thing to press?",
+              "ru": "Понятно ли, что нажать, и одна ли это вещь?"
+            },
+            "rubric": [
+              {
+                "at": 2,
+                "label": {
+                  "en": "five buttons, all of them loud",
+                  "ru": "пять кнопок, и все кричат"
+                }
+              },
+              {
+                "at": 5,
+                "label": {
+                  "en": "one button that says \"buy\"",
+                  "ru": "одна кнопка «купить»"
+                }
+              },
+              {
+                "at": 8,
+                "label": {
+                  "en": "the button finishes the sentence before it",
+                  "ru": "кнопка договаривает фразу перед ней"
+                }
+              }
+            ]
+          }
+        ],
+        "version_roles": [
+          {
+            "key": "draft",
+            "skeleton": {
+              "en": "Subject: \nPreview: \n\n## Opening\n\n\n## The thing\n\n\n## What to press\n\n",
+              "ru": "Тема: \nПревью: \n\n## Начало\n\n\n## Вещь\n\n\n## Что нажать\n\n"
+            }
+          }
+        ]
+      }
+    ],
+    "work_meta_fields": [
+      {
+        "key": "sponsor",
+        "removed": true
+      },
+      {
+        "key": "product",
+        "label": {
+          "en": "What it is about",
+          "ru": "О чём товар"
+        },
+        "type": "text"
+      },
+      {
+        "key": "segment",
+        "label": {
+          "en": "Who gets it",
+          "ru": "Кому уходит"
+        },
+        "type": "text"
+      },
+      {
+        "key": "trigger",
+        "label": {
+          "en": "Goes out when",
+          "ru": "Уходит, когда"
+        },
+        "type": "text",
+        "kinds": [
+          "sequence"
+        ]
+      }
+    ],
+    "prompts": [
+      {
+        "key": "one-ask",
+        "label": {
+          "en": "Leave one ask",
+          "ru": "Оставить один призыв"
+        },
+        "category": "critique",
+        "when": {
+          "en": "When a letter wants the reader to do three things: which one it is really for, and what to do with the others.",
+          "ru": "Когда письмо просит о трёх вещах сразу: ради какой оно написано и куда деть остальные."
+        },
+        "description": {
+          "en": "The one thing the letter is for, and what stands in its way.",
+          "ru": "Одна вещь, ради которой письмо, и что ей мешает."
+        },
+        "icon": "flask",
+        "template": "A letter called \"{title}\":\n\n{role:draft}\n\nWhat does it ask for?",
+        "method": "# One ask\n\n## Role\n\nYou read the letter on a phone, in a queue, with one hand.\n\n## How\n\n1. List everything the letter asks for: each link, each button, each \"by the way\".\n2. Say which one it was written for. If the text does not tell, say that first.\n3. For each of the others: cut it, move it to another letter, or put it below the end as one quiet line.\n4. Read the way to the button: what has to be believed before it is pressed, and whether the letter says it.\n5. Offer three wordings of the button, each finishing a sentence the reader could say.\n\n## Output\n\nThe one ask, the list of the rest with what to do, the three wordings.\n\n## Never\n\nNo invented hurry: no \"last chance\" when it is not, no countdown the shop will not keep."
+      },
+      {
+        "key": "thing-story",
+        "label": {
+          "en": "The story of the thing",
+          "ru": "История вещи"
+        },
+        "category": "writing",
+        "when": {
+          "en": "When the product is good and the letter reads like its label: where it came from, who made it, what went wrong on the way.",
+          "ru": "Когда товар хороший, а письмо читается как этикетка: откуда он, кто его сделал и что пошло не так."
+        },
+        "description": {
+          "en": "Questions to ask the maker, and three ways to open the letter.",
+          "ru": "Вопросы к мастеру и три начала письма."
+        },
+        "icon": "book",
+        "template": "A letter called \"{title}\":\n\n{role:draft}\n\nWhat is written down of it:\n\n{fields}\n\nFind the story in it.",
+        "method": "# The story of the thing\n\n## Role\n\nYou have bought too many things from people who told you how they were made.\n\n## How\n\n1. Take from the letter every fact about the thing that no other thing of its kind could claim. Say how many there are.\n2. Where there are fewer than three, write the questions to ask the maker: six of them, each about one moment and not about \"the process\".\n3. Offer three openings of two sentences: from a mistake, from a pair of hands, from the person who will use it. Use the facts you have, and leave [brackets] for the ones you do not.\n\n## Output\n\nThe facts, the questions, the openings.\n\n## Never\n\nNever invent a grandfather, a village or a tradition. What is not known stays in brackets."
+      },
+      {
+        "key": "letter-chain",
+        "label": {
+          "en": "Read the chain as one reader",
+          "ru": "Прочесть цепочку подряд"
+        },
+        "category": "critique",
+        "when": {
+          "en": "When letters go out by themselves after an order: how this one reads after the ones before it.",
+          "ru": "Когда письма уходят сами после заказа: как это читается после предыдущих."
+        },
+        "description": {
+          "en": "What the reader knows by this letter, and what it says twice.",
+          "ru": "Что читатель уже знает к этому письму и что оно повторяет."
+        },
+        "icon": "list",
+        "template": "An automatic letter called \"{title}\". What is written down of it, when it goes out among the rest:\n\n{fields}\n\n{role:draft}\n\nRead it as somebody who has had the ones before it.",
+        "method": "# The chain\n\n## Role\n\nYou ordered something a week ago. This is not the first letter since.\n\n## How\n\n1. From when it goes out, say what has happened to the reader by then: the parcel is on its way, has come, was liked, was sent back. Name what the letter does not allow for.\n2. Mark every sentence that an earlier letter of such a chain has surely said.\n3. Say what the reader would want to know on that very day and the letter does not tell.\n4. Say whether it should go out at all when they have written to the shop meanwhile.\n\n## Output\n\nFour short parts in that order, then the letter with what is said twice struck out.\n\n## Never\n\nNever thank for the order again.",
+        "kinds": [
+          "sequence"
+        ]
+      }
+    ]
+  }
+}

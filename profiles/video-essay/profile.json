@@ -1,0 +1,450 @@
+{
+  "key": "podcast",
+  "name": "Video essays",
+  "description": "Long videos made of a script, a shot list and archive footage, with a list of what every claim rests on.",
+  "extends": "podcast",
+  "config": {
+    "work_kinds": [
+      {
+        "key": "segment",
+        "removed": true
+      },
+      {
+        "key": "episode",
+        "label": {
+          "en": "Video",
+          "ru": "Ролик"
+        },
+        "icon": "film",
+        "folder": "videos/{id}",
+        "axes": [
+          {
+            "key": "hook",
+            "description": {
+              "en": "Does the first half minute ask a question worth twenty more?",
+              "ru": "Задаёт ли первая половина минуты вопрос, ради которого смотрят ещё двадцать?"
+            }
+          },
+          {
+            "key": "delivery",
+            "removed": true
+          },
+          {
+            "key": "evidence",
+            "label": {
+              "en": "Evidence",
+              "ru": "Доказательства"
+            },
+            "weight": 1.5,
+            "scale": 10.0,
+            "description": {
+              "en": "Does every claim stand on something that can be shown?",
+              "ru": "Стоит ли каждое утверждение на чём-то, что можно показать?"
+            },
+            "rubric": [
+              {
+                "at": 2,
+                "label": {
+                  "en": "told as known by everybody",
+                  "ru": "подано как всем известное"
+                }
+              },
+              {
+                "at": 5,
+                "label": {
+                  "en": "sources are there, the weakest claim is the loudest",
+                  "ru": "источники есть, но слабее всего подкреплено самое громкое"
+                }
+              },
+              {
+                "at": 8,
+                "label": {
+                  "en": "a doubter runs out of questions",
+                  "ru": "у сомневающегося кончаются вопросы"
+                }
+              }
+            ]
+          },
+          {
+            "key": "picture",
+            "label": {
+              "en": "Picture",
+              "ru": "Картинка"
+            },
+            "weight": 1.0,
+            "scale": 10.0,
+            "description": {
+              "en": "Is there something to look at that the voice does not already say?",
+              "ru": "Есть ли на что смотреть, кроме того, что уже говорит голос?"
+            },
+            "rubric": [
+              {
+                "at": 2,
+                "label": {
+                  "en": "a voice over a slideshow",
+                  "ru": "голос поверх слайдов"
+                }
+              },
+              {
+                "at": 5,
+                "label": {
+                  "en": "the picture illustrates the words",
+                  "ru": "картинка поясняет слова"
+                }
+              },
+              {
+                "at": 8,
+                "label": {
+                  "en": "with the sound off you would still watch",
+                  "ru": "смотрели бы и без звука"
+                }
+              }
+            ]
+          }
+        ],
+        "version_roles": [
+          {
+            "key": "script",
+            "skeleton": {
+              "en": "## The question\n\n\n## What everybody thinks\n\n\n## What is wrong with it\n\n\n## What was found\n\n\n## What it changes\n\n",
+              "ru": "## Вопрос\n\n\n## Как думают все\n\n\n## Что с этим не так\n\n\n## Что нашлось\n\n\n## Что это меняет\n\n"
+            }
+          },
+          {
+            "key": "shots",
+            "label": {
+              "en": "Shot list",
+              "ru": "Список кадров"
+            },
+            "body": "markdown"
+          },
+          {
+            "key": "sources",
+            "label": {
+              "en": "Sources",
+              "ru": "Источники"
+            },
+            "body": "markdown",
+            "skeleton": {
+              "en": "## Claims\n\n\n## Footage and pictures\n\n\n## Music\n\n",
+              "ru": "## Утверждения\n\n\n## Съёмка и картинки\n\n\n## Музыка\n\n"
+            }
+          }
+        ],
+        "statuses": [
+          {
+            "key": "draft"
+          },
+          {
+            "key": "checked",
+            "label": {
+              "en": "Fact-checked",
+              "ru": "Факты проверены"
+            },
+            "derive": "manual",
+            "colour": "info"
+          },
+          {
+            "key": "recorded",
+            "label": {
+              "en": "Voice recorded",
+              "ru": "Голос записан"
+            }
+          },
+          {
+            "key": "cut",
+            "label": {
+              "en": "Cut",
+              "ru": "Смонтировано"
+            },
+            "derive": "manual",
+            "colour": "accent"
+          },
+          {
+            "key": "scored"
+          },
+          {
+            "key": "scheduled"
+          },
+          {
+            "key": "released"
+          },
+          {
+            "key": "shelved"
+          }
+        ]
+      },
+      {
+        "key": "trailer",
+        "axes": [
+          {
+            "key": "hook",
+            "description": {
+              "en": "Does the first half minute ask a question worth twenty more?",
+              "ru": "Задаёт ли первая половина минуты вопрос, ради которого смотрят ещё двадцать?"
+            }
+          },
+          {
+            "key": "delivery",
+            "removed": true
+          },
+          {
+            "key": "evidence",
+            "label": {
+              "en": "Evidence",
+              "ru": "Доказательства"
+            },
+            "weight": 1.5,
+            "scale": 10.0,
+            "description": {
+              "en": "Does every claim stand on something that can be shown?",
+              "ru": "Стоит ли каждое утверждение на чём-то, что можно показать?"
+            },
+            "rubric": [
+              {
+                "at": 2,
+                "label": {
+                  "en": "told as known by everybody",
+                  "ru": "подано как всем известное"
+                }
+              },
+              {
+                "at": 5,
+                "label": {
+                  "en": "sources are there, the weakest claim is the loudest",
+                  "ru": "источники есть, но слабее всего подкреплено самое громкое"
+                }
+              },
+              {
+                "at": 8,
+                "label": {
+                  "en": "a doubter runs out of questions",
+                  "ru": "у сомневающегося кончаются вопросы"
+                }
+              }
+            ]
+          },
+          {
+            "key": "picture",
+            "label": {
+              "en": "Picture",
+              "ru": "Картинка"
+            },
+            "weight": 1.0,
+            "scale": 10.0,
+            "description": {
+              "en": "Is there something to look at that the voice does not already say?",
+              "ru": "Есть ли на что смотреть, кроме того, что уже говорит голос?"
+            },
+            "rubric": [
+              {
+                "at": 2,
+                "label": {
+                  "en": "a voice over a slideshow",
+                  "ru": "голос поверх слайдов"
+                }
+              },
+              {
+                "at": 5,
+                "label": {
+                  "en": "the picture illustrates the words",
+                  "ru": "картинка поясняет слова"
+                }
+              },
+              {
+                "at": 8,
+                "label": {
+                  "en": "with the sound off you would still watch",
+                  "ru": "смотрели бы и без звука"
+                }
+              }
+            ]
+          }
+        ],
+        "version_roles": [
+          {
+            "key": "script",
+            "skeleton": {
+              "en": "## The question\n\n\n## What everybody thinks\n\n\n## What is wrong with it\n\n\n## What was found\n\n\n## What it changes\n\n",
+              "ru": "## Вопрос\n\n\n## Как думают все\n\n\n## Что с этим не так\n\n\n## Что нашлось\n\n\n## Что это меняет\n\n"
+            }
+          },
+          {
+            "key": "shots",
+            "label": {
+              "en": "Shot list",
+              "ru": "Список кадров"
+            },
+            "body": "markdown"
+          },
+          {
+            "key": "sources",
+            "label": {
+              "en": "Sources",
+              "ru": "Источники"
+            },
+            "body": "markdown",
+            "skeleton": {
+              "en": "## Claims\n\n\n## Footage and pictures\n\n\n## Music\n\n",
+              "ru": "## Утверждения\n\n\n## Съёмка и картинки\n\n\n## Музыка\n\n"
+            }
+          }
+        ],
+        "statuses": [
+          {
+            "key": "draft"
+          },
+          {
+            "key": "checked",
+            "label": {
+              "en": "Fact-checked",
+              "ru": "Факты проверены"
+            },
+            "derive": "manual",
+            "colour": "info"
+          },
+          {
+            "key": "recorded",
+            "label": {
+              "en": "Voice recorded",
+              "ru": "Голос записан"
+            }
+          },
+          {
+            "key": "cut",
+            "label": {
+              "en": "Cut",
+              "ru": "Смонтировано"
+            },
+            "derive": "manual",
+            "colour": "accent"
+          },
+          {
+            "key": "scored"
+          },
+          {
+            "key": "scheduled"
+          },
+          {
+            "key": "released"
+          },
+          {
+            "key": "shelved"
+          }
+        ]
+      }
+    ],
+    "work_meta_fields": [
+      {
+        "key": "guest",
+        "removed": true
+      },
+      {
+        "key": "narrator",
+        "label": {
+          "en": "Voice",
+          "ru": "Голос"
+        },
+        "type": "text"
+      }
+    ],
+    "prompts": [
+      {
+        "key": "refine",
+        "kinds": [
+          "episode",
+          "trailer"
+        ]
+      },
+      {
+        "key": "research",
+        "kinds": [
+          "episode",
+          "trailer"
+        ]
+      },
+      {
+        "key": "scenarios",
+        "kinds": [
+          "episode",
+          "trailer"
+        ]
+      },
+      {
+        "key": "write",
+        "kinds": [
+          "episode",
+          "trailer"
+        ]
+      },
+      {
+        "key": "fact-check",
+        "label": {
+          "en": "Check the claims",
+          "ru": "Проверить утверждения"
+        },
+        "category": "critique",
+        "when": {
+          "en": "Before the voice is recorded: every claim of the script beside what it rests on, so that nothing has to be said again.",
+          "ru": "До записи голоса: каждое утверждение сценария рядом с тем, на чём оно держится, чтобы не переписывать."
+        },
+        "description": {
+          "en": "Every claim, what it rests on and which ones to say otherwise.",
+          "ru": "Каждое утверждение, его опора и что сказать иначе."
+        },
+        "icon": "globe",
+        "template": "A video called \"{title}\".\n\nIts script:\n\n{role:script}\n\nIts sources:\n\n{role:sources}\n\nCheck what it claims.",
+        "method": "# Checking the claims\n\n## Role\n\nYou are the person who gets the letter afterwards. You read a script for what can be shown to be wrong.\n\n## How\n\n1. List every claim of fact: a number, a date, a name, a quotation, a cause, a \"first\" and a \"most\". An opinion is not a claim; an opinion dressed as a fact is.\n2. For each, find it in the sources given. Then look it up and say what you found, where, and how good the place is. An encyclopedia is where you start, not where you stop.\n3. Mark each: it stands, it stands with a word changed, nobody seems to know, it is wrong. For the second give the words.\n4. Look hardest at the claims the video is built on and at those that sound best.\n5. Say which quotations could not be traced to the person.\n\n## Output\n\nA table in the order of the script: the claim, the mark, where it was found, the words to use. The wrong ones first above it, in a list.\n\n## Never\n\nNever say you checked what you could not open. Never fill a gap with what is usually true.",
+        "kinds": [
+          "episode"
+        ],
+        "web": true
+      },
+      {
+        "key": "shot-list",
+        "label": {
+          "en": "Write the shot list",
+          "ru": "Составить список кадров"
+        },
+        "category": "writing",
+        "when": {
+          "en": "When the script is settled: what is on the screen while each paragraph is said, and where it comes from.",
+          "ru": "Когда сценарий готов: что на экране, пока звучит каждый абзац, и откуда это взять."
+        },
+        "description": {
+          "en": "What is on the screen, paragraph by paragraph, and where to get it.",
+          "ru": "Что на экране, абзац за абзацем, и где это взять."
+        },
+        "icon": "clapperboard",
+        "template": "The script of a video called \"{title}\":\n\n{role:script}\n\nWrite its shot list.",
+        "method": "# Shot list\n\n## Role\n\nYou are an editor who has to fill twenty minutes and has no crew. You think in things that can be found, drawn or filmed on a table.\n\n## How\n\n1. Go paragraph by paragraph. Give the time it takes to say, at a hundred and fifty words a minute.\n2. For each, name the pictures: archive film, a photograph, a map, a document, an animation, a thing filmed close. Say how long each stands; a picture that says nothing new is gone after four seconds.\n3. Show what the words leave out. When they name a thing, show what it did.\n4. Mark what somebody owns and what is free to use, and say where to look for it.\n5. Mark the places where the picture should stop and the voice go on over one still frame.\n\n## Output\n\nMarkdown, a heading for each part of the script, a line for each picture: time, what is seen, where it is from.\n\n## Never\n\nNo stock footage of people looking at screens. No picture invented of a real event without saying that it was made.",
+        "kinds": [
+          "episode"
+        ],
+        "produces": "version:shots"
+      },
+      {
+        "key": "retention",
+        "label": {
+          "en": "Where they stop watching",
+          "ru": "Где перестанут смотреть"
+        },
+        "category": "critique",
+        "when": {
+          "en": "When the script is long and even: the places a viewer leaves, and what to move there.",
+          "ru": "Когда сценарий длинный и ровный: места, где зритель уходит, и что туда передвинуть."
+        },
+        "description": {
+          "en": "The five places a viewer leaves, and why.",
+          "ru": "Пять мест, где зритель уходит, и почему."
+        },
+        "icon": "gauge",
+        "template": "The script of a video called \"{title}\":\n\n{role:script}\n\nWhere will they stop watching?",
+        "method": "# Where they stop watching\n\n## Role\n\nYou are a tired viewer with a thumb over the next video. You owe the author nothing.\n\n## How\n\n1. Read from the top and note each question the script opens and the place it is answered. A stretch with no question open is where people leave.\n2. Find the five weakest places. For each, say what you were waiting for there and did not get: the point again, a name you had forgotten, a list, a farewell before the end.\n3. Say what could stand there instead, taken from later in the same script.\n4. Look at the first thirty seconds apart from the rest: what is promised, and is it what the video gives?\n\n## Output\n\nFive places by their first words, each with the reason and the move. Then the first thirty seconds.\n\n## Never\n\nNo tricks: no \"stay to the end\", no question the video does not answer.",
+        "kinds": [
+          "episode"
+        ]
+      }
+    ]
+  }
+}

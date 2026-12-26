@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": {
+    "en": "Letters of a shop",
+    "ru": "Письма магазина"
+  },
+  "description": {
+    "en": "New things, stories behind them, and letters that go out by themselves after an order.",
+    "ru": "Новинки, истории за ними и письма, которые уходят сами после заказа."
+  },
+  "author": "lacodda",
+  "kilna": "1.40",
+  "updated_at": "2026-12-26"
+}

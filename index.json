@@ -1,0 +1,77 @@
+{
+  "format_version": 1,
+  "profiles": [
+    {
+      "id": "rap",
+      "version": 1,
+      "digest": "c66f6041a8e856288dc88cfb2f58fb9c2ce2be4be77be98c646dc4641ffe583c",
+      "name": {
+        "en": "Rap",
+        "ru": "Рэп"
+      },
+      "description": {
+        "en": "Sixteens, a beat by somebody, features and mixtapes.",
+        "ru": "Куплеты по шестнадцать, бит, фиты и микстейпы."
+      },
+      "author": "lacodda",
+      "extends": "music",
+      "kilna": "1.40",
+      "updated_at": "2026-12-26",
+      "document_url": "profiles/rap/profile.json"
+    },
+    {
+      "id": "shop-letters",
+      "version": 1,
+      "digest": "765349922eec9a7dc00c2069fdadb1edfff233e03bb1fa8e783a1e8bfeec91be",
+      "name": {
+        "en": "Letters of a shop",
+        "ru": "Письма магазина"
+      },
+      "description": {
+        "en": "New things, stories behind them, and letters that go out by themselves after an order.",
+        "ru": "Новинки, истории за ними и письма, которые уходят сами после заказа."
+      },
+      "author": "lacodda",
+      "extends": "newsletter",
+      "kilna": "1.40",
+      "updated_at": "2026-12-26",
+      "document_url": "profiles/shop-letters/profile.json"
+    },
+    {
+      "id": "tabletop",
+      "version": 1,
+      "digest": "03229aaa77350aaee78d740c53c18a15d891630eae7e83c910b0fa1330e5059b",
+      "name": {
+        "en": "Tabletop role-playing",
+        "ru": "Настольная ролевая игра"
+      },
+      "description": {
+        "en": "Adventures, encounters and handouts, with the cast and the places of a campaign.",
+        "ru": "Приключения, сцены и раздатки, с персонажами и местами кампании."
+      },
+      "author": "lacodda",
+      "extends": "novel",
+      "kilna": "1.40",
+      "updated_at": "2026-12-26",
+      "document_url": "profiles/tabletop/profile.json"
+    },
+    {
+      "id": "video-essay",
+      "version": 1,
+      "digest": "55bcff3b50f8028aaaabef2dbc215631f610b2b038a1dc7c8b1f636e3778f868",
+      "name": {
+        "en": "Video essays",
+        "ru": "Видеоэссе"
+      },
+      "description": {
+        "en": "Long videos made of a script, a shot list and archive footage, with a list of what every claim rests on.",
+        "ru": "Длинные ролики из сценария, списка кадров и архива, со списком, на чём держится каждое утверждение."
+      },
+      "author": "lacodda",
+      "extends": "podcast",
+      "kilna": "1.40",
+      "updated_at": "2026-12-26",
+      "document_url": "profiles/video-essay/profile.json"
+    }
+  ]
+}

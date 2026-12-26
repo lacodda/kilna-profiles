@@ -1,0 +1,1166 @@
+{
+  "key": "novel",
+  "name": "Tabletop",
+  "description": "Adventures, encounters and handouts, with the cast and the places of a campaign.",
+  "extends": "novel",
+  "config": {
+    "work_kinds": [
+      {
+        "key": "chapter",
+        "removed": true
+      },
+      {
+        "key": "scene",
+        "removed": true
+      },
+      {
+        "key": "story",
+        "removed": true
+      },
+      {
+        "key": "adventure",
+        "label": {
+          "en": "Adventure",
+          "ru": "Приключение"
+        },
+        "icon": "book-open",
+        "folder": "adventures/{id}",
+        "conception": {
+          "brief": "brief",
+          "idea": "premise",
+          "with": [
+            "outline"
+          ],
+          "boards": [
+            "research",
+            "scenarios"
+          ]
+        },
+        "axes": [
+          {
+            "key": "pull",
+            "label": {
+              "en": "Choice",
+              "ru": "Выбор"
+            },
+            "weight": 2.0,
+            "scale": 10.0,
+            "description": {
+              "en": "Do the players decide anything that matters, or walk along a corridor?",
+              "ru": "Решают ли игроки что-то важное или идут по коридору?"
+            }
+          },
+          {
+            "key": "prose",
+            "label": {
+              "en": "At the table",
+              "ru": "За столом"
+            },
+            "weight": 1.5,
+            "scale": 10.0,
+            "description": {
+              "en": "Can it be run from the page: found at a glance, read aloud without stumbling?",
+              "ru": "Можно ли вести прямо с листа: найти взглядом, прочесть вслух не спотыкаясь?"
+            }
+          },
+          {
+            "key": "character",
+            "label": {
+              "en": "Cast",
+              "ru": "Персонажи"
+            },
+            "weight": 1.5,
+            "scale": 10.0,
+            "description": {
+              "en": "Does each person in it want something the game master can play?",
+              "ru": "Хочет ли каждый в нём чего-то, что ведущему есть как сыграть?"
+            }
+          },
+          {
+            "key": "structure",
+            "label": {
+              "en": "Structure",
+              "ru": "Структура"
+            },
+            "weight": 1.0,
+            "scale": 10.0,
+            "description": {
+              "en": "Does it hold when the players go somewhere else?",
+              "ru": "Держится ли, когда игроки пошли не туда?"
+            }
+          },
+          {
+            "key": "tension",
+            "label": {
+              "en": "Stakes",
+              "ru": "Ставки"
+            },
+            "weight": 1.0,
+            "scale": 10.0,
+            "description": {
+              "en": "What is lost if nobody does anything?",
+              "ru": "Что пропадёт, если никто ничего не сделает?"
+            }
+          }
+        ],
+        "tiers": [
+          {
+            "key": "rework",
+            "label": {
+              "en": "Needs rework",
+              "ru": "Нужна переработка"
+            },
+            "min": 0.0
+          },
+          {
+            "key": "usable",
+            "label": {
+              "en": "Usable",
+              "ru": "Годится"
+            },
+            "min": 55.0
+          },
+          {
+            "key": "strong",
+            "label": {
+              "en": "Strong",
+              "ru": "Сильная"
+            },
+            "min": 70.0
+          },
+          {
+            "key": "keystone",
+            "label": {
+              "en": "Keystone",
+              "ru": "Опорная"
+            },
+            "min": 82.0
+          }
+        ],
+        "version_roles": [
+          {
+            "key": "text",
+            "label": {
+              "en": "Text",
+              "ru": "Текст"
+            },
+            "body": "markdown",
+            "skeleton": {
+              "en": "## What is going on\n\n\n## How it starts\n\n\n## Scenes\n\n\n## Who is here\n\n\n## If they go elsewhere\n\n\n## How it may end\n\n",
+              "ru": "## Что происходит\n\n\n## С чего начинается\n\n\n## Сцены\n\n\n## Кто здесь\n\n\n## Если пойдут не туда\n\n\n## Чем может кончиться\n\n"
+            },
+            "beside": [
+              "outline",
+              "notes"
+            ]
+          },
+          {
+            "key": "outline",
+            "label": {
+              "en": "Outline",
+              "ru": "План"
+            },
+            "body": "markdown",
+            "skeleton": {
+              "en": "## Premise\n\n\n## Beats\n\n\n## Ending\n\n",
+              "ru": "## Идея\n\n\n## Ключевые события\n\n\n## Финал\n\n"
+            }
+          },
+          {
+            "key": "notes",
+            "label": {
+              "en": "Working notes",
+              "ru": "Рабочие заметки"
+            },
+            "body": "markdown"
+          },
+          {
+            "key": "brief",
+            "label": {
+              "en": "Brief",
+              "ru": "Бриф"
+            },
+            "body": "markdown",
+            "counts_as_version": false,
+            "skeleton": {
+              "en": "## What it is about\n\n## Who will play it\n\n## What they should remember\n\n## How long it runs\n",
+              "ru": "## О чём это\n\n## Кто будет играть\n\n## Что им запомнится\n\n## На сколько часов\n"
+            }
+          }
+        ],
+        "release_kinds": [
+          {
+            "key": "published",
+            "label": {
+              "en": "Publication",
+              "ru": "Публикация"
+            },
+            "requires": [
+              "text"
+            ],
+            "icon": "book",
+            "links": [
+              "books.apple.com",
+              "kobo.com",
+              "play.google.com/store/books/"
+            ],
+            "fields": [
+              {
+                "key": "title",
+                "label": {
+                  "en": "Title",
+                  "ru": "Заголовок"
+                },
+                "type": "line",
+                "required": true,
+                "template": "{title}"
+              },
+              {
+                "key": "blurb",
+                "label": {
+                  "en": "Blurb",
+                  "ru": "Аннотация"
+                },
+                "type": "text",
+                "required": true,
+                "hint": {
+                  "en": "The back cover.",
+                  "ru": "Текст для задней обложки."
+                }
+              },
+              {
+                "key": "tags",
+                "label": {
+                  "en": "Tags",
+                  "ru": "Теги"
+                },
+                "type": "tags",
+                "hint": {
+                  "en": "Comma separated.",
+                  "ru": "Через запятую."
+                }
+              }
+            ]
+          },
+          {
+            "key": "table",
+            "label": {
+              "en": "At the table",
+              "ru": "За столом"
+            },
+            "requires": [
+              "text"
+            ],
+            "icon": "users",
+            "fields": [
+              {
+                "key": "title",
+                "label": {
+                  "en": "Title",
+                  "ru": "Заголовок"
+                },
+                "type": "line",
+                "required": true,
+                "template": "{title}"
+              },
+              {
+                "key": "recap",
+                "label": {
+                  "en": "What happened last time",
+                  "ru": "Что было в прошлый раз"
+                },
+                "type": "text",
+                "hint": {
+                  "en": "Read aloud before the first scene.",
+                  "ru": "Читается вслух перед первой сценой."
+                }
+              }
+            ]
+          }
+        ],
+        "statuses": [
+          {
+            "key": "draft",
+            "label": {
+              "en": "Draft",
+              "ru": "Черновик"
+            },
+            "derive": "draft"
+          },
+          {
+            "key": "revised",
+            "label": {
+              "en": "Revised",
+              "ru": "Доработано"
+            },
+            "derive": "manual",
+            "colour": "info"
+          },
+          {
+            "key": "playtested",
+            "label": {
+              "en": "Playtested",
+              "ru": "Обкатано"
+            },
+            "derive": "manual",
+            "colour": "info"
+          },
+          {
+            "key": "scored",
+            "label": {
+              "en": "Scored",
+              "ru": "Оценено"
+            },
+            "derive": "scored",
+            "colour": "accent"
+          },
+          {
+            "key": "ready",
+            "label": {
+              "en": "Ready for the table",
+              "ru": "Готово к игре"
+            },
+            "derive": "scheduled",
+            "colour": "warn"
+          },
+          {
+            "key": "published",
+            "label": {
+              "en": "Played",
+              "ru": "Сыграно"
+            },
+            "derive": "released",
+            "colour": "good"
+          },
+          {
+            "key": "shelved",
+            "label": {
+              "en": "Shelved",
+              "ru": "На полке"
+            },
+            "derive": "manual",
+            "colour": "plain"
+          }
+        ]
+      },
+      {
+        "key": "encounter",
+        "label": {
+          "en": "Encounter",
+          "ru": "Сцена"
+        },
+        "icon": "users",
+        "folder": "encounters/{id}",
+        "conception": {
+          "brief": "brief",
+          "idea": "premise",
+          "with": [
+            "outline"
+          ],
+          "boards": [
+            "research",
+            "scenarios"
+          ]
+        },
+        "axes": [
+          {
+            "key": "pull",
+            "label": {
+              "en": "Choice",
+              "ru": "Выбор"
+            },
+            "weight": 2.0,
+            "scale": 10.0,
+            "description": {
+              "en": "Do the players decide anything that matters, or walk along a corridor?",
+              "ru": "Решают ли игроки что-то важное или идут по коридору?"
+            }
+          },
+          {
+            "key": "prose",
+            "label": {
+              "en": "At the table",
+              "ru": "За столом"
+            },
+            "weight": 1.5,
+            "scale": 10.0,
+            "description": {
+              "en": "Can it be run from the page: found at a glance, read aloud without stumbling?",
+              "ru": "Можно ли вести прямо с листа: найти взглядом, прочесть вслух не спотыкаясь?"
+            }
+          },
+          {
+            "key": "character",
+            "label": {
+              "en": "Cast",
+              "ru": "Персонажи"
+            },
+            "weight": 1.5,
+            "scale": 10.0,
+            "description": {
+              "en": "Does each person in it want something the game master can play?",
+              "ru": "Хочет ли каждый в нём чего-то, что ведущему есть как сыграть?"
+            }
+          },
+          {
+            "key": "structure",
+            "label": {
+              "en": "Structure",
+              "ru": "Структура"
+            },
+            "weight": 1.0,
+            "scale": 10.0,
+            "description": {
+              "en": "Does it hold when the players go somewhere else?",
+              "ru": "Держится ли, когда игроки пошли не туда?"
+            }
+          },
+          {
+            "key": "tension",
+            "label": {
+              "en": "Stakes",
+              "ru": "Ставки"
+            },
+            "weight": 1.0,
+            "scale": 10.0,
+            "description": {
+              "en": "What is lost if nobody does anything?",
+              "ru": "Что пропадёт, если никто ничего не сделает?"
+            }
+          }
+        ],
+        "tiers": [
+          {
+            "key": "rework",
+            "label": {
+              "en": "Needs rework",
+              "ru": "Нужна переработка"
+            },
+            "min": 0.0
+          },
+          {
+            "key": "usable",
+            "label": {
+              "en": "Usable",
+              "ru": "Годится"
+            },
+            "min": 55.0
+          },
+          {
+            "key": "strong",
+            "label": {
+              "en": "Strong",
+              "ru": "Сильная"
+            },
+            "min": 70.0
+          },
+          {
+            "key": "keystone",
+            "label": {
+              "en": "Keystone",
+              "ru": "Опорная"
+            },
+            "min": 82.0
+          }
+        ],
+        "version_roles": [
+          {
+            "key": "text",
+            "label": {
+              "en": "Text",
+              "ru": "Текст"
+            },
+            "body": "markdown",
+            "skeleton": {
+              "en": "## What is going on\n\n\n## How it starts\n\n\n## Scenes\n\n\n## Who is here\n\n\n## If they go elsewhere\n\n\n## How it may end\n\n",
+              "ru": "## Что происходит\n\n\n## С чего начинается\n\n\n## Сцены\n\n\n## Кто здесь\n\n\n## Если пойдут не туда\n\n\n## Чем может кончиться\n\n"
+            },
+            "beside": [
+              "outline",
+              "notes"
+            ]
+          },
+          {
+            "key": "outline",
+            "label": {
+              "en": "Outline",
+              "ru": "План"
+            },
+            "body": "markdown",
+            "skeleton": {
+              "en": "## Premise\n\n\n## Beats\n\n\n## Ending\n\n",
+              "ru": "## Идея\n\n\n## Ключевые события\n\n\n## Финал\n\n"
+            }
+          },
+          {
+            "key": "notes",
+            "label": {
+              "en": "Working notes",
+              "ru": "Рабочие заметки"
+            },
+            "body": "markdown"
+          },
+          {
+            "key": "brief",
+            "label": {
+              "en": "Brief",
+              "ru": "Бриф"
+            },
+            "body": "markdown",
+            "counts_as_version": false,
+            "skeleton": {
+              "en": "## What it is about\n\n## Who will play it\n\n## What they should remember\n\n## How long it runs\n",
+              "ru": "## О чём это\n\n## Кто будет играть\n\n## Что им запомнится\n\n## На сколько часов\n"
+            }
+          }
+        ],
+        "release_kinds": [
+          {
+            "key": "published",
+            "label": {
+              "en": "Publication",
+              "ru": "Публикация"
+            },
+            "requires": [
+              "text"
+            ],
+            "icon": "book",
+            "links": [
+              "books.apple.com",
+              "kobo.com",
+              "play.google.com/store/books/"
+            ],
+            "fields": [
+              {
+                "key": "title",
+                "label": {
+                  "en": "Title",
+                  "ru": "Заголовок"
+                },
+                "type": "line",
+                "required": true,
+                "template": "{title}"
+              },
+              {
+                "key": "blurb",
+                "label": {
+                  "en": "Blurb",
+                  "ru": "Аннотация"
+                },
+                "type": "text",
+                "required": true,
+                "hint": {
+                  "en": "The back cover.",
+                  "ru": "Текст для задней обложки."
+                }
+              },
+              {
+                "key": "tags",
+                "label": {
+                  "en": "Tags",
+                  "ru": "Теги"
+                },
+                "type": "tags",
+                "hint": {
+                  "en": "Comma separated.",
+                  "ru": "Через запятую."
+                }
+              }
+            ]
+          },
+          {
+            "key": "table",
+            "label": {
+              "en": "At the table",
+              "ru": "За столом"
+            },
+            "requires": [
+              "text"
+            ],
+            "icon": "users",
+            "fields": [
+              {
+                "key": "title",
+                "label": {
+                  "en": "Title",
+                  "ru": "Заголовок"
+                },
+                "type": "line",
+                "required": true,
+                "template": "{title}"
+              },
+              {
+                "key": "recap",
+                "label": {
+                  "en": "What happened last time",
+                  "ru": "Что было в прошлый раз"
+                },
+                "type": "text",
+                "hint": {
+                  "en": "Read aloud before the first scene.",
+                  "ru": "Читается вслух перед первой сценой."
+                }
+              }
+            ]
+          }
+        ],
+        "statuses": [
+          {
+            "key": "draft",
+            "label": {
+              "en": "Draft",
+              "ru": "Черновик"
+            },
+            "derive": "draft"
+          },
+          {
+            "key": "revised",
+            "label": {
+              "en": "Revised",
+              "ru": "Доработано"
+            },
+            "derive": "manual",
+            "colour": "info"
+          },
+          {
+            "key": "playtested",
+            "label": {
+              "en": "Playtested",
+              "ru": "Обкатано"
+            },
+            "derive": "manual",
+            "colour": "info"
+          },
+          {
+            "key": "scored",
+            "label": {
+              "en": "Scored",
+              "ru": "Оценено"
+            },
+            "derive": "scored",
+            "colour": "accent"
+          },
+          {
+            "key": "ready",
+            "label": {
+              "en": "Ready for the table",
+              "ru": "Готово к игре"
+            },
+            "derive": "scheduled",
+            "colour": "warn"
+          },
+          {
+            "key": "published",
+            "label": {
+              "en": "Played",
+              "ru": "Сыграно"
+            },
+            "derive": "released",
+            "colour": "good"
+          },
+          {
+            "key": "shelved",
+            "label": {
+              "en": "Shelved",
+              "ru": "На полке"
+            },
+            "derive": "manual",
+            "colour": "plain"
+          }
+        ]
+      },
+      {
+        "key": "handout",
+        "label": {
+          "en": "Handout",
+          "ru": "Раздатка"
+        },
+        "icon": "file-text",
+        "folder": "handouts/{id}",
+        "axes": [
+          {
+            "key": "pull",
+            "label": {
+              "en": "Choice",
+              "ru": "Выбор"
+            },
+            "weight": 2.0,
+            "scale": 10.0,
+            "description": {
+              "en": "Do the players decide anything that matters, or walk along a corridor?",
+              "ru": "Решают ли игроки что-то важное или идут по коридору?"
+            }
+          },
+          {
+            "key": "prose",
+            "label": {
+              "en": "At the table",
+              "ru": "За столом"
+            },
+            "weight": 1.5,
+            "scale": 10.0,
+            "description": {
+              "en": "Can it be run from the page: found at a glance, read aloud without stumbling?",
+              "ru": "Можно ли вести прямо с листа: найти взглядом, прочесть вслух не спотыкаясь?"
+            }
+          },
+          {
+            "key": "character",
+            "label": {
+              "en": "Cast",
+              "ru": "Персонажи"
+            },
+            "weight": 1.5,
+            "scale": 10.0,
+            "description": {
+              "en": "Does each person in it want something the game master can play?",
+              "ru": "Хочет ли каждый в нём чего-то, что ведущему есть как сыграть?"
+            }
+          },
+          {
+            "key": "structure",
+            "label": {
+              "en": "Structure",
+              "ru": "Структура"
+            },
+            "weight": 1.0,
+            "scale": 10.0,
+            "description": {
+              "en": "Does it hold when the players go somewhere else?",
+              "ru": "Держится ли, когда игроки пошли не туда?"
+            }
+          },
+          {
+            "key": "tension",
+            "label": {
+              "en": "Stakes",
+              "ru": "Ставки"
+            },
+            "weight": 1.0,
+            "scale": 10.0,
+            "description": {
+              "en": "What is lost if nobody does anything?",
+              "ru": "Что пропадёт, если никто ничего не сделает?"
+            }
+          }
+        ],
+        "tiers": [
+          {
+            "key": "rework",
+            "label": {
+              "en": "Needs rework",
+              "ru": "Нужна переработка"
+            },
+            "min": 0.0
+          },
+          {
+            "key": "usable",
+            "label": {
+              "en": "Usable",
+              "ru": "Годится"
+            },
+            "min": 55.0
+          },
+          {
+            "key": "strong",
+            "label": {
+              "en": "Strong",
+              "ru": "Сильная"
+            },
+            "min": 70.0
+          },
+          {
+            "key": "keystone",
+            "label": {
+              "en": "Keystone",
+              "ru": "Опорная"
+            },
+            "min": 82.0
+          }
+        ],
+        "version_roles": [
+          {
+            "key": "text",
+            "label": {
+              "en": "Text",
+              "ru": "Текст"
+            },
+            "body": "markdown",
+            "skeleton": {
+              "en": "## What is going on\n\n\n## How it starts\n\n\n## Scenes\n\n\n## Who is here\n\n\n## If they go elsewhere\n\n\n## How it may end\n\n",
+              "ru": "## Что происходит\n\n\n## С чего начинается\n\n\n## Сцены\n\n\n## Кто здесь\n\n\n## Если пойдут не туда\n\n\n## Чем может кончиться\n\n"
+            },
+            "beside": [
+              "outline",
+              "notes"
+            ]
+          },
+          {
+            "key": "outline",
+            "label": {
+              "en": "Outline",
+              "ru": "План"
+            },
+            "body": "markdown",
+            "skeleton": {
+              "en": "## Premise\n\n\n## Beats\n\n\n## Ending\n\n",
+              "ru": "## Идея\n\n\n## Ключевые события\n\n\n## Финал\n\n"
+            }
+          },
+          {
+            "key": "notes",
+            "label": {
+              "en": "Working notes",
+              "ru": "Рабочие заметки"
+            },
+            "body": "markdown"
+          },
+          {
+            "key": "brief",
+            "label": {
+              "en": "Brief",
+              "ru": "Бриф"
+            },
+            "body": "markdown",
+            "counts_as_version": false,
+            "skeleton": {
+              "en": "## What it is about\n\n## Who will play it\n\n## What they should remember\n\n## How long it runs\n",
+              "ru": "## О чём это\n\n## Кто будет играть\n\n## Что им запомнится\n\n## На сколько часов\n"
+            }
+          }
+        ],
+        "release_kinds": [
+          {
+            "key": "published",
+            "label": {
+              "en": "Publication",
+              "ru": "Публикация"
+            },
+            "requires": [
+              "text"
+            ],
+            "icon": "book",
+            "links": [
+              "books.apple.com",
+              "kobo.com",
+              "play.google.com/store/books/"
+            ],
+            "fields": [
+              {
+                "key": "title",
+                "label": {
+                  "en": "Title",
+                  "ru": "Заголовок"
+                },
+                "type": "line",
+                "required": true,
+                "template": "{title}"
+              },
+              {
+                "key": "blurb",
+                "label": {
+                  "en": "Blurb",
+                  "ru": "Аннотация"
+                },
+                "type": "text",
+                "required": true,
+                "hint": {
+                  "en": "The back cover.",
+                  "ru": "Текст для задней обложки."
+                }
+              },
+              {
+                "key": "tags",
+                "label": {
+                  "en": "Tags",
+                  "ru": "Теги"
+                },
+                "type": "tags",
+                "hint": {
+                  "en": "Comma separated.",
+                  "ru": "Через запятую."
+                }
+              }
+            ]
+          },
+          {
+            "key": "table",
+            "label": {
+              "en": "At the table",
+              "ru": "За столом"
+            },
+            "requires": [
+              "text"
+            ],
+            "icon": "users",
+            "fields": [
+              {
+                "key": "title",
+                "label": {
+                  "en": "Title",
+                  "ru": "Заголовок"
+                },
+                "type": "line",
+                "required": true,
+                "template": "{title}"
+              },
+              {
+                "key": "recap",
+                "label": {
+                  "en": "What happened last time",
+                  "ru": "Что было в прошлый раз"
+                },
+                "type": "text",
+                "hint": {
+                  "en": "Read aloud before the first scene.",
+                  "ru": "Читается вслух перед первой сценой."
+                }
+              }
+            ]
+          }
+        ],
+        "statuses": [
+          {
+            "key": "draft",
+            "label": {
+              "en": "Draft",
+              "ru": "Черновик"
+            },
+            "derive": "draft"
+          },
+          {
+            "key": "revised",
+            "label": {
+              "en": "Revised",
+              "ru": "Доработано"
+            },
+            "derive": "manual",
+            "colour": "info"
+          },
+          {
+            "key": "playtested",
+            "label": {
+              "en": "Playtested",
+              "ru": "Обкатано"
+            },
+            "derive": "manual",
+            "colour": "info"
+          },
+          {
+            "key": "scored",
+            "label": {
+              "en": "Scored",
+              "ru": "Оценено"
+            },
+            "derive": "scored",
+            "colour": "accent"
+          },
+          {
+            "key": "ready",
+            "label": {
+              "en": "Ready for the table",
+              "ru": "Готово к игре"
+            },
+            "derive": "scheduled",
+            "colour": "warn"
+          },
+          {
+            "key": "published",
+            "label": {
+              "en": "Played",
+              "ru": "Сыграно"
+            },
+            "derive": "released",
+            "colour": "good"
+          },
+          {
+            "key": "shelved",
+            "label": {
+              "en": "Shelved",
+              "ru": "На полке"
+            },
+            "derive": "manual",
+            "colour": "plain"
+          }
+        ]
+      }
+    ],
+    "work_meta_fields": [
+      {
+        "key": "pov",
+        "removed": true
+      },
+      {
+        "key": "system",
+        "label": {
+          "en": "Rules",
+          "ru": "Правила"
+        },
+        "type": "text"
+      },
+      {
+        "key": "level",
+        "label": {
+          "en": "For whom",
+          "ru": "Для кого"
+        },
+        "type": "text"
+      },
+      {
+        "key": "sessions",
+        "label": {
+          "en": "Sessions",
+          "ru": "Встреч"
+        },
+        "type": "number",
+        "kinds": [
+          "adventure"
+        ]
+      }
+    ],
+    "collection_kinds": [
+      {
+        "key": "book",
+        "removed": true
+      },
+      {
+        "key": "part",
+        "removed": true
+      },
+      {
+        "key": "campaign",
+        "label": {
+          "en": "Campaign",
+          "ru": "Кампания"
+        }
+      }
+    ],
+    "prompts": [
+      {
+        "key": "voice",
+        "removed": true
+      },
+      {
+        "key": "next",
+        "removed": true
+      },
+      {
+        "key": "refine",
+        "kinds": [
+          "adventure",
+          "encounter"
+        ]
+      },
+      {
+        "key": "research",
+        "kinds": [
+          "adventure",
+          "encounter"
+        ]
+      },
+      {
+        "key": "scenarios",
+        "kinds": [
+          "adventure",
+          "encounter"
+        ]
+      },
+      {
+        "key": "write",
+        "kinds": [
+          "adventure",
+          "encounter"
+        ]
+      },
+      {
+        "key": "read-aloud",
+        "label": {
+          "en": "Write the read-aloud text",
+          "ru": "Написать текст для чтения вслух"
+        },
+        "category": "writing",
+        "when": {
+          "en": "When a scene is worked out and has no words to open it with: a few sentences to read to the players.",
+          "ru": "Когда сцена продумана, а открыть её нечем: несколько фраз, которые ведущий прочтёт игрокам."
+        },
+        "description": {
+          "en": "What the players see, hear and smell, in four sentences.",
+          "ru": "Что игроки видят, слышат и чуют, в четырёх фразах."
+        },
+        "icon": "quote",
+        "template": "An encounter called \"{title}\":\n\n{role:text}\n\nWrite the text a game master reads aloud as it opens.",
+        "method": "# Read-aloud text\n\n## Role\n\nYou have run games for people who had been at work all day. You know they listen to three sentences and remember one.\n\n## How\n\n1. Four sentences at most, forty to seventy words, in the present tense.\n2. Begin with what is nearest to the senses, and let one of them be neither sight nor sound.\n3. End on the thing that asks to be acted on: a movement, a question, an open door.\n4. Say only what the characters could notice. What they would have to look for stays out and is listed below.\n\n## Output\n\nThe text. Under it two lists: what they notice if they look closer, and what they cannot know yet.\n\n## Never\n\nNever say what the characters feel, think or do. Those belong to the players.",
+        "kinds": [
+          "encounter"
+        ]
+      },
+      {
+        "key": "elsewhere",
+        "label": {
+          "en": "If they go elsewhere",
+          "ru": "Если пойдут не туда"
+        },
+        "category": "critique",
+        "when": {
+          "en": "Before a session: the five things your players will do instead of what is written, and what each leads to.",
+          "ru": "Перед встречей: пять вещей, которые игроки сделают вместо написанного, и куда каждая ведёт."
+        },
+        "description": {
+          "en": "Five ways round the plan, and what to have ready for each.",
+          "ru": "Пять путей мимо плана и что держать наготове для каждого."
+        },
+        "icon": "compare",
+        "template": "An adventure called \"{title}\":\n\n{role:text}\n\nWhat will the players do instead?",
+        "method": "# If they go elsewhere\n\n## Role\n\nYou are five players at once: one talks to everybody, one steals, one attacks, one distrusts the person who hired them, one wants to leave.\n\n## How\n\n1. Read what the adventure expects at each turn. Name the points where it needs the players to do one certain thing.\n2. For each of the five, say what they do at the first such point and what the text has to answer it.\n3. Where the text has nothing, offer the smallest thing that would hold: a person who wants something, a consequence, a second way to the same news.\n4. Never offer a wall. The world answers, it does not refuse.\n\n## Output\n\nFive short parts: what they do, what happens, what to write down before the session. Then the one weakest joint of the plan and how to loosen it.\n\n## Never\n\nNo new plots. The adventure is the author's, and it stays that one.",
+        "kinds": [
+          "adventure",
+          "encounter"
+        ]
+      },
+      {
+        "key": "cast-voices",
+        "label": {
+          "en": "Voices for the cast",
+          "ru": "Голоса персонажей"
+        },
+        "category": "writing",
+        "when": {
+          "en": "When there are more than two people in a scene and they all sound like the game master: how each talks and what they want right now.",
+          "ru": "Когда в сцене больше двух человек и все говорят голосом ведущего: как говорит каждый и чего хочет сейчас."
+        },
+        "description": {
+          "en": "A line, a habit and a wish for each person in the scene.",
+          "ru": "Реплика, привычка и желание для каждого в сцене."
+        },
+        "icon": "list",
+        "template": "An encounter called \"{title}\":\n\n{role:text}\n\nWho is in it:\n\n{canon}\n\nGive each of them a voice.",
+        "method": "# Voices for the cast\n\n## Role\n\nYou hand a game master a card they can glance at in the middle of a sentence and become somebody.\n\n## How\n\n1. For each person named in the scene: what they want in the next five minutes, what they will not say, and one habit that can be done sitting down.\n2. Give two lines in their own words: one for when it goes their way, one for when it does not.\n3. Make them differ by how they build a sentence, not by an accent. Long and careful, short and late, always a question.\n4. Take what the canon says of them as it is. Where it says nothing, say that you made it up.\n\n## Output\n\nOne card per person, five lines each, the most important first.\n\n## Never\n\nNo accents spelled out, no mockery of how real people talk.",
+        "kinds": [
+          "encounter"
+        ]
+      },
+      {
+        "key": "one-page",
+        "label": {
+          "en": "Fit it on one page",
+          "ru": "Уложить на страницу"
+        },
+        "category": "writing",
+        "when": {
+          "en": "The evening before: the whole adventure as a page to run it from.",
+          "ru": "Вечером накануне: всё приключение на одной странице, с которой его можно вести."
+        },
+        "description": {
+          "en": "One page to run the session from.",
+          "ru": "Одна страница, с которой ведут встречу."
+        },
+        "icon": "scroll",
+        "template": "An adventure called \"{title}\":\n\n{role:text}\n\nPut what is needed at the table on one page.",
+        "method": "# One page\n\n## Role\n\nYou prepare the sheet that lies next to the dice. Nobody reads it: they look for a word on it.\n\n## How\n\n1. One line on what is really going on.\n2. The scenes in the order they are likely to come, each in one line: where, who, what turns it.\n3. Every name that will be needed, with three words beside it.\n4. The numbers the rules ask for, and nothing that can be looked up.\n5. What happens if they do nothing, by the clock.\n\n## Output\n\nThe page: headings, short lines, no paragraphs. Under four hundred words.\n\n## Never\n\nNo background that will not come up. It is in the adventure, and it can stay there.",
+        "kinds": [
+          "adventure"
+        ]
+      }
+    ]
+  }
+}

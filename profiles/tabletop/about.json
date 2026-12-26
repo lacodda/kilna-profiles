@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": {
+    "en": "Tabletop role-playing",
+    "ru": "Настольная ролевая игра"
+  },
+  "description": {
+    "en": "Adventures, encounters and handouts, with the cast and the places of a campaign.",
+    "ru": "Приключения, сцены и раздатки, с персонажами и местами кампании."
+  },
+  "author": "lacodda",
+  "kilna": "1.40",
+  "updated_at": "2026-12-26"
+}
