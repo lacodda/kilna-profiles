@@ -39,8 +39,8 @@
     },
     {
       "id": "tabletop",
-      "version": 1,
-      "digest": "03229aaa77350aaee78d740c53c18a15d891630eae7e83c910b0fa1330e5059b",
+      "version": 2,
+      "digest": "e67bfcccbacf41d39f85dcee1058e739c3d32dcfeb061cd57eecdf6ce11f2bf9",
       "name": {
         "en": "Tabletop role-playing",
         "ru": "Настольная ролевая игра"

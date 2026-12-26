@@ -79,9 +79,12 @@ function entryOf(id) {
   }
   for (const skill of profile.config?.prompts ?? []) {
     if (skill.removed || skill.template === undefined) continue
-    for (const field of ['label', 'when', 'description']) {
-      if (!said(skill[field])) wrong(`skill \`${skill.key}\` has no ${field}`)
-    }
+    // One of the base's, reworded, goes on being called what the base calls it:
+    // a skill says all three of these or none.
+    const names = ['label', 'when', 'description']
+    const missing = names.filter((field) => !said(skill[field]))
+    if (missing.length === names.length) continue
+    for (const field of missing) wrong(`skill \`${skill.key}\` has no ${field}`)
   }
   for (const style of profile.styles ?? []) {
     const picture = style.preview_webp
